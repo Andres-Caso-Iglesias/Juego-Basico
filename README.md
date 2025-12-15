@@ -28,14 +28,14 @@ Al tratarse de una aplicación basada en tecnologías web estándar, no requiere
     *   `styles.css`
     *   `img/` (Directorio de recursos gráficos)
 3.  **Ejecución**:
-    Abra el archivo `main.html` en cualquier navegador web moderno (Google Chrome, Mozilla Firefox, Microsoft Edge, etc.).
+    Abra el archivo `main.html` en cualquier navegador web (Google Chrome, Mozilla Firefox, Microsoft Edge, etc.).
 
 ## Instrucciones de Uso
 1.  **Inicio**: Al cargar la aplicación, seleccione uno de los tres personajes disponibles haciendo clic en su imagen correspondiente.
 2.  **Desafío**: Se presentará un problema lógico o matemático en el panel inferior, dependiendo del personaje seleccionado:
-    *   **Caballero**: Completar palabras con letras faltantes.
-    *   **Elfo**: Resolver operaciones aritméticas de suma.
-    *   **Mago**: Resolver acertijos de lógica.
+    *   **Caballero**: Completar palabras con letras faltantes (tipo ahorcado).
+    *   **Elfo**: Resolver operaciones matematicas (sumas).
+    *   **Mago**: Resolver acertijos (en plan esfinge).
 3.  **Interacción**: Introduzca la respuesta en el campo de texto y pulse el botón de **"Comprobar"**.
 4.  **Progreso**: El sistema evaluará la respuesta. Un acierto incrementará la puntuación, mientras que un fallo la reducirá.
 5.  **Finalización**: El juego concluye al alcanzar 10 aciertos (Victoria) o al descender a -10 puntos (Derrota).
@@ -47,3 +47,4 @@ La organización del código fuente es la siguiente:
 *   `script.js`: Contiene la lógica de negocio. Incluye funciones para la selección de juegos, generación aleatoria de preguntas y validación de respuestas.
 *   `styles.css`: Hoja de estilos personalizada que complementa las clases de Bootstrap.
 *   `img/`: Directorio que almacena los activos gráficos utilizados en la interfaz.
+
